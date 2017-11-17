@@ -1,0 +1,22 @@
+## Roadmap 
+This describes our planned roadmap for the Charity Committee app, as of Nov 17, 2017. 
+Incomplete tasks below have been created within issues.   
+ 
+***
+
+Prototype
+
+        [X] Create basic application skeleton
+        [X] Create data model
+        [WIP] Create application front-end
+            - Add labels for all controls (Events, Amount, Donations)
+            - Get some corporate identity items in the page (Janelia logo, HHMI colors etc.)
+            - Amount field needs to be in currency format, not a text field
+        [X] Build admin interface
+        [WIP] Build login page
+            - Restrict access to pages when not logged in
+        [ ] LDAP connection
+        [WIP] Deploy application to an internal VM
+            - Set up SSL (HTTPS) - (since we are dealing with passwords and personal information, communication should be encrypted)
+            - Configure NGINX and uWSGI so that application is deployed
+               http://uwsgi-docs.readthedocs.io/en/latest/WSGIquickstart.html
